@@ -1,0 +1,90 @@
+馃殌 Starting deployment process...
+馃搫 Setting up environment file...
+鉁?.env file already exists
+馃敡 Setting up Wrangler configuration files...
+鉁?Configuration E:\aitool\LinshiEmail\moemail\wrangler.json already exists.
+鉁?Configuration E:\aitool\LinshiEmail\moemail\wrangler.email.json already exists.
+鉁?Configuration E:\aitool\LinshiEmail\moemail\wrangler.cleanup.json already exists.
+馃攳 Checking if database "moemail-db" exists...
+馃摑 Updating database ID (c15ba6d0-8d77-4005-b0d2-6d2ca1a46ffa) in configurations...
+鉁?Updated database ID in wrangler.json
+鉁?Updated database ID in wrangler.email.json
+鉁?Updated database ID in wrangler.cleanup.json
+鉁?Database "moemail-db" already exists (ID: c15ba6d0-8d77-4005-b0d2-6d2ca1a46ffa)
+馃摑 Migrating remote database...
+
+E:\aitool\LinshiEmail\moemail>echo 10.10.0 
+10.10.0
+鉁?Database migration completed successfully
+馃攳 Checking if KV namespace "moemail-kv" exists...
+馃摑 Updating KV namespace ID (09b48c26cc27444b9f51a6b177529bf3) in configurations...
+鉁?Updated KV namespace ID in wrangler.json
+鉁?KV namespace "moemail-kv" found by name (ID: 09b48c26cc27444b9f51a6b177529bf3)
+馃攳 Checking if project "moemail" exists...
+鉁?Project already exists, proceeding with update...
+馃攼 Pushing environment secrets to Pages...
+馃摑 Found 3 secrets to push: AUTH_GITHUB_ID, AUTH_GITHUB_SECRET, AUTH_SECRET
+
+E:\aitool\LinshiEmail\moemail>echo 10.10.0 
+10.10.0
+鉁?Secrets pushed successfully
+馃毀 Deploying to Cloudflare Pages...
+
+> moemail@0.1.0 deploy:pages
+> npm run build:pages && wrangler pages deploy .vercel/output/static --branch main
+
+
+> moemail@0.1.0 build:pages
+> npx @cloudflare/next-on-pages
+
+鈿★笍 @cloudflare/next-on-pages CLI v.1.13.7
+
+鈿★笍 Warning: It seems like you're on a Windows system, the Vercel CLI (run by @cloudflare/next-on-pages
+鈿★笍 to build your application) seems not to work reliably on Windows so if you experience issues during
+鈿★笍 the build process please try switching to a different operating system or running
+鈿★笍 @cloudflare/next-on-pages under the Windows Subsystem for Linux
+
+EXIT WHEN NOT EXPECTED
+
+SHELLAC COMMAND FAILED!
+Executing: npm --version in E:\aitool\LinshiEmail\moemail
+
+STDOUT:
+
+
+
+STDERR:
+
+
+
+鈿★笍 Unexpected error: {"cmd":"npm --version","stdout":"","stderr":""}
+鉂?Pages deployment failed: Error: Command failed: npm run deploy:pages
+    at genericNodeError (node:internal/errors:985:15)
+    at wrappedFn (node:internal/errors:539:14)
+    at checkExecSyncError (node:child_process:925:11)
+    at execSync (node:child_process:997:15)
+    at deployPages (E:\aitool\LinshiEmail\moemail\scripts\deploy\index.ts:373:5)
+    at main (E:\aitool\LinshiEmail\moemail\scripts\deploy\index.ts:487:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5) {
+  status: 1,
+  signal: null,
+  output: [ null, null, null ],
+  pid: 38636,
+  stdout: null,
+  stderr: null
+}
+鉂?Deployment failed: Error: Command failed: npm run deploy:pages
+    at genericNodeError (node:internal/errors:985:15)
+    at wrappedFn (node:internal/errors:539:14)
+    at checkExecSyncError (node:child_process:925:11)
+    at execSync (node:child_process:997:15)
+    at deployPages (E:\aitool\LinshiEmail\moemail\scripts\deploy\index.ts:373:5)
+    at main (E:\aitool\LinshiEmail\moemail\scripts\deploy\index.ts:487:5)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5) {
+  status: 1,
+  signal: null,
+  output: [ null, null, null ],
+  pid: 38636,
+  stdout: null,
+  stderr: null
+}
